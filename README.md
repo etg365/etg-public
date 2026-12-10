@@ -14,4 +14,4 @@ Rules for this repo:
 
 | Script | Use | Run |
 |---|---|---|
-| `intune.ps1` | Register a device in Windows Autopilot from OOBE, then reboot once the profile is assigned | Shift+F10 at the region screen, `PowerShell`, then `Invoke-RestMethod -Uri "https://raw.githubusercontent.com/etg365/etg-public/main/intune.ps1" \| Invoke-Expression` |
+| `intune.ps1` | Register a device in Windows Autopilot from OOBE, then reboot once the profile is assigned | Shift+F10 at the region screen, `PowerShell`, then `Invoke-RestMethod -Uri "https://tinyurl.com/etg-autopilot" \| Invoke-Expression` (short link to the raw file) |
