@@ -14,4 +14,4 @@ Rules for this repo:
 
 | Script | Use | Run |
 |---|---|---|
-| `intune.ps1` | Register a device in Windows Autopilot from OOBE, then reboot once the profile is assigned | Shift+F10 at the region screen, `PowerShell`, then `Invoke-RestMethod -Uri "https://tinyurl.com/etg-autopilot" \| Invoke-Expression` (short link to the raw file) |
+| `intune.ps1` (v1.2) | Register a device in Windows Autopilot from OOBE, then reboot once the profile is assigned. First use in a tenant needs Global Admin organisation consent for Microsoft Graph Command Line Tools | Shift+F10 at the region screen, `PowerShell`, then `Invoke-RestMethod -Uri "https://tinyurl.com/etg-autopilot" \| Invoke-Expression` (short link to the raw file) |
